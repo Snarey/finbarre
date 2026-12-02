@@ -2,7 +2,7 @@
 
 - Original: https://finbarre.com/speaking.html
 - Published: 2026-11-30T21:13:04.973Z
-- Updated: 2026-12-02T15:55:39.643Z
+- Updated: 2026-12-02T19:27:21.581Z
 - Description: Book tarot historian Finbarre Snarey for talks, festivals, podcasts and expert interviews on tarot history, art, folklore and popular culture.
 - Author: Finbarre Snarey
 
@@ -15,6 +15,10 @@ I’m passionate about sharing the fascinating history behind the cards, busting
  
 
 Whether you're curating a festival, museum, gallery, or library event, or looking for an voice for a podcast, panel, or broadcast, I’d be delighted to join you.
+
+ 
+
+Professional biographies, speaker introductions and suggested interview topics are available in my [digital press kit](https://finbarre.com/press-kit/?utm_source=chatgpt.com).
 
  
 

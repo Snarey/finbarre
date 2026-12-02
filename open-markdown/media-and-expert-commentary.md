@@ -2,11 +2,13 @@
 
 - Original: https://finbarre.com/media-and-expert-commentary.html
 - Published: 2026-11-30T21:30:17.758Z
-- Updated: 2026-12-02T14:16:00.603Z
+- Updated: 2026-12-02T19:28:33.750Z
 - Description: Tarot historian Finbarre Snarey provides expert media commentary on tarot history, art and folklore. Featured in Forbes, The Guardian and international press.
 - Author: Finbarre Snarey
 
-From national dailies to international magazines, I provide journalists and editors with accessible historical research and commentary on tarot, folklore, and symbolism.
+From national dailies to international magazines, I provide journalists and editors with accessible historical research and commentary on tarot, folklore, and symbolism.  
+  
+[View and download my press kit](https://finbarre.com/press-kit/?utm_source=chatgpt.com)
 
  
 
