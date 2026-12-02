@@ -2,7 +2,7 @@
 
 - Original: https://finbarre.com/about.html
 - Published: 2026-11-30T19:37:54.644Z
-- Updated: 2026-12-02T15:47:22.013Z
+- Updated: 2026-12-02T16:02:49.239Z
 - Description: British tarot historian, founder of the British Tarot Archive and creator of Tarot Interviews and the 50-part Tarot DMs interview series.
 - Author: Finbarre Snarey
 
@@ -14,7 +14,7 @@ My research examines British tarot history, the life and work of Pamela Colman S
 
  
 
-# The British Tarot Archive
+## The British Tarot Archive
 
  
 
