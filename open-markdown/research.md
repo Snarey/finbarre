@@ -1,14 +1,10 @@
-# Research
+# Tarot Research
 
 - Original: https://finbarre.com/research.html
 - Published: 2026-11-30T21:01:08.488Z
-- Updated: 2026-12-02T14:13:43.871Z
+- Updated: 2026-12-02T15:17:02.044Z
 - Description: Research by tarot historian Finbarre Snarey into British tarot history, Pamela Colman Smith, the Rider-Waite-Smith tarot and living cultural heritage.
 - Author: Finbarre Snarey
-
-# Tarot Research
-
- 
 
 I explore the history of tarot through its art, printing, publication and use. My research brings together historical decks, archival evidence and the experiences of tarot readers to uncover the stories behind the cards.
 

@@ -1,14 +1,10 @@
-# Speaking
+# Speaking & Podcast Appearances
 
 - Original: https://finbarre.com/speaking.html
 - Published: 2026-11-30T21:13:04.973Z
-- Updated: 2026-12-02T14:14:34.145Z
+- Updated: 2026-12-02T15:17:41.057Z
 - Description: Book tarot historian Finbarre Snarey for talks, festivals, podcasts and expert interviews on tarot history, art, folklore and popular culture.
 - Author: Finbarre Snarey
-
-# Speaking and podcast appearances
-
- 
 
 With over thirty years of tarot experience and two decades behind the microphone, I love bringing history, art, folklore, and popular culture into lively, down-to-earth conversation.
 

@@ -1,14 +1,10 @@
-# About
+# About Finbarre Snarey
 
 - Original: https://finbarre.com/about.html
 - Published: 2026-11-30T19:37:54.644Z
-- Updated: 2026-12-02T14:11:04.236Z
+- Updated: 2026-12-02T15:16:42.382Z
 - Description: British tarot historian, founder of the British Tarot Archive and creator of Tarot Interviews and the 50-part Tarot DMs interview series.
 - Author: Finbarre Snarey
-
-# About Finbarre Snarey
-
- 
 
 I am a tarot historian, researcher, and curator based in Beeston, Nottinghamshire. Over the past thirty years, I have read and studied tarot, tracing its history, artwork, and cultural reach.
 
