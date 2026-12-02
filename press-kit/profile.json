@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Finbarre Snarey",
+  "jobTitle": "Tarot Historian & Researcher",
+  "url": "https://finbarre.com/",
+  "description": "Finbarre Snarey is a British tarot historian, researcher and founder of the British Tarot Archive. With more than thirty years of experience reading tarot, he specialises in British tarot history, Pamela Colman Smith and living heritage. He has presented at Tate Britain, Goldsmiths and the Society of Antiquaries of London.",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "British Tarot Archive"
+  },
+  "sameAs": [
+    "https://www.instagram.com/finbarre/",
+    "https://uk.linkedin.com/in/finbarre"
+  ]
+}
