@@ -2,7 +2,7 @@
 
 - Original: https://finbarre.com/research.html
 - Published: 2026-11-30T21:01:08.488Z
-- Updated: 2026-12-02T15:17:02.044Z
+- Updated: 2026-12-02T19:00:34.019Z
 - Description: Research by tarot historian Finbarre Snarey into British tarot history, Pamela Colman Smith, the Rider-Waite-Smith tarot and living cultural heritage.
 - Author: Finbarre Snarey
 
@@ -43,7 +43,7 @@ Drawing on the British Tarot Archive's collection, I examined how publishers hav
 
  
 
-[Conference programme](https://www.sal.org.uk/events/lines-of-enquiry/) · [Watch the morning session](https://www.youtube.com/watch?v=uymvj8Sj5eY)
+[Watch the morning session](https://www.youtube.com/watch?v=uymvj8Sj5eY)
 
  
 
