@@ -2,15 +2,15 @@
 
 - Original: https://finbarre.com/speaking.html
 - Published: 2026-11-30T21:13:04.973Z
-- Updated: 2026-12-02T15:17:41.057Z
+- Updated: 2026-12-02T15:55:39.643Z
 - Description: Book tarot historian Finbarre Snarey for talks, festivals, podcasts and expert interviews on tarot history, art, folklore and popular culture.
 - Author: Finbarre Snarey
 
-With over thirty years of tarot experience and two decades behind the microphone, I love bringing history, art, folklore, and popular culture into lively, down-to-earth conversation.
+With over thirty years of tarot experience and two decades behind the microphone, I love bringing history, art, folklore, and popular culture into lively, accessible conversation.
 
  
 
-Tarot is a treasure trove of stories. I’m passionate about sharing the fascinating history behind the cards, busting a few myths along the way, and exploring how these iconic images still speak to us.
+I’m passionate about sharing the fascinating history behind the cards, busting a few myths along the way, and exploring how these iconic images still speak to us. Tarot is a treasure trove of stories!
 
  
 
