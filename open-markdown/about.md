@@ -2,7 +2,7 @@
 
 - Original: https://finbarre.com/about.html
 - Published: 2026-11-30T19:37:54.644Z
-- Updated: 2026-12-02T15:16:42.382Z
+- Updated: 2026-12-02T15:47:22.013Z
 - Description: British tarot historian, founder of the British Tarot Archive and creator of Tarot Interviews and the 50-part Tarot DMs interview series.
 - Author: Finbarre Snarey
 
@@ -10,11 +10,19 @@ I am a tarot historian, researcher, and curator based in Beeston, Nottinghamshir
 
  
 
-My research examines British tarot history, the life and work of Pamela Colman Smith, the Rider-Waite-Smith deck, and the living traditions that sustain tarot today.The British Tarot Archive
+My research examines British tarot history, the life and work of Pamela Colman Smith, the Rider-Waite-Smith deck, and the living traditions that sustain tarot today.
 
  
 
-I founded the [British Tarot Archive](https://britishtarotarchive.org/) to document and preserve Britain's tarot heritage. Alongside a team of volunteers, I collect, catalogue, and study historical and contemporary decks - uncovering their artistic influences and origins.
+# The British Tarot Archive
+
+ 
+
+I founded the [British Tarot Archive](https://britishtarotarchive.org/) to document and preserve Britain's tarot heritage. Alongside a team of volunteers, I collect, catalogue and study historical and contemporary decks, uncovering their origins, artistic influences and cultural significance.
+
+ 
+
+The Archive also works alongside [Tarot Amnesty](https://tarotamnesty.org/), a voluntary initiative I founded to rehome unwanted tarot and oracle decks with new readers free of charge. Decks of particular historical or cultural significance may, with the donor's consent, be added to the Archive for preservation and research.
 
  
 
@@ -42,9 +50,10 @@ Both of my projects test the boundaries of traditional interviewing and explore 
 
  
 
-Joanne Harris · Lauren Beukes · Adrian Tchaikovsky  
-Julian Simpson · Lucy Rose · Sacha Coward  
-C. B. Lee · Dr Thomas Waters
+| Joanne Harris | Lauren Beukes | Adrian Tchaikovsky |
+| --- | --- | --- |
+| Julian Simpson | Lucy Rose | Sacha Coward |
+| C. B. Lee | Dr Thomas Waters | Frank Turner |
 
  
 
