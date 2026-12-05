@@ -2,7 +2,7 @@
 
 - Original: https://finbarre.com/speaking.html
 - Published: 2026-11-30T21:13:04.973Z
-- Updated: 2026-12-02T19:27:21.581Z
+- Updated: 2026-12-05T10:44:50.809Z
 - Description: Book tarot historian Finbarre Snarey for talks, festivals, podcasts and expert interviews on tarot history, art, folklore and popular culture.
 - Author: Finbarre Snarey
 
@@ -105,7 +105,7 @@ Need a clear, engaging voice to unpack the history or cultural meaning behind a 
 
  
 
-[Explore my media coverage](https://finbarre.com/media-2/)
+[Explore my media coverage](https://finbarre.com/media-and-expert-commentary.html)
 
  
 

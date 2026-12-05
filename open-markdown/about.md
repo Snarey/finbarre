@@ -2,7 +2,7 @@
 
 - Original: https://finbarre.com/about.html
 - Published: 2026-11-30T19:37:54.644Z
-- Updated: 2026-12-02T16:02:49.239Z
+- Updated: 2026-12-05T10:44:14.858Z
 - Description: British tarot historian, founder of the British Tarot Archive and creator of Tarot Interviews and the 50-part Tarot DMs interview series.
 - Author: Finbarre Snarey
 
@@ -77,5 +77,5 @@ My aim is to make tarot history accessible to a wider audience and encourage its
 
  
 
-[Explore my research](https://finbarre.com/tarot-research/)  
-[Speaking and media enquiries](https://finbarre.com/speaking-and-collaborations/)
+[Explore my research](https://finbarre.com/research.html)  
+[Speaking and podcast enquiries](https://finbarre.com/speaking.html)
