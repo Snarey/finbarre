@@ -12,5 +12,6 @@
 
 - [About Finbarre Snarey](https://finbarre.com/open-markdown/about.md): British tarot historian, founder of the British Tarot Archive and creator of Tarot Interviews and the 50-part Tarot DMs interview series.
 - [Media & Expert Commentary](https://finbarre.com/open-markdown/media-and-expert-commentary.md): Tarot historian Finbarre Snarey provides expert media commentary on tarot history, art and folklore. Featured in Forbes, The Guardian and international press.
+- [Press Kit](https://finbarre.com/open-markdown/press-kit.md): Press kit for Finbarre Snarey, tarot historian and researcher. Download biographies, media resources and information for interviews and speaking engagements.
 - [Speaking & Podcast Appearances](https://finbarre.com/open-markdown/speaking.md): Book tarot historian Finbarre Snarey for talks, festivals, podcasts and expert interviews on tarot history, art, folklore and popular culture.
 - [Tarot Research](https://finbarre.com/open-markdown/research.md): Research by tarot historian Finbarre Snarey into British tarot history, Pamela Colman Smith, the Rider-Waite-Smith tarot and living cultural heritage.
