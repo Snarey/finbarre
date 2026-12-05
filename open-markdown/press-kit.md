@@ -2,7 +2,7 @@
 
 - Original: https://finbarre.com/press-kit.html
 - Published: 2026-12-05T13:08:58.291Z
-- Updated: 2026-12-05T13:17:39.315Z
+- Updated: 2026-12-05T13:26:52.650Z
 - Description: Press kit for Finbarre Snarey, tarot historian and researcher. Download biographies, media resources and information for interviews and speaking engagements.
 - Author: Finbarre Snarey
 
@@ -174,8 +174,6 @@ Our guest is Finbarre Snarey, tarot historian, researcher and founder of the Bri
 - [Research and publications](https://finbarre.com/research.html)
 - [Speaking engagements](https://finbarre.com/speaking.html)
 - [Media and expert commentary](https://finbarre.com/media-and-expert-commentary.html)
- 
-
  
 
 ## Contact and professional profiles
