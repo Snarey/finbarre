@@ -2,7 +2,7 @@
 
 - Original: https://finbarre.com/research.html
 - Published: 2026-11-30T21:01:08.488Z
-- Updated: 2026-12-02T19:00:34.019Z
+- Updated: 2026-12-05T12:27:00.267Z
 - Description: Research by tarot historian Finbarre Snarey into British tarot history, Pamela Colman Smith, the Rider-Waite-Smith tarot and living cultural heritage.
 - Author: Finbarre Snarey
 
@@ -10,7 +10,7 @@ I explore the history of tarot through its art, printing, publication and use. M
 
  
 
-I specialise in British tarot history, Pamela Colman Smith and the development of the Rider-Waite-Smith tarot, examining its artistic origins and its enduring influence on popular culture.
+I specialise in British tarot history, Pamela Colman Smith and the development of the Rider-Waite-Smith tarot. A particular focus of my work is comparative iconography, examining individual objects, visual motifs and recurring imagery to understand the artistic and cultural references within the cards.
 
  
 
@@ -20,10 +20,40 @@ I specialise in British tarot history, Pamela Colman Smith and the development o
 - British tarot history and heritage
 - Pamela Colman Smith and nineteenth-century art
 - The Rider-Waite-Smith tarot
+- Comparative iconography and visual symbolism
+- Iconographic indexing and classification
 - Tarot printing, publishing and material culture
 - Folklore, theatre and symbolism
 - Tarot as living cultural heritage
 - Chance-based interviewing methods
+ 
+
+## Card Meanings: A Digital Index of Tarot Iconography
+
+ 
+
+I created [CardMeanings.com](https://cardmeanings.com/) as a digital reference resource for all 78 cards of the Rider-Waite-Smith tarot.
+
+ 
+
+The project uses iconographic indexing to identify and catalogue the objects, plants, animals, architectural features, gestures and recurring motifs within Pamela Colman Smith's illustrations.
+
+ 
+
+By recording these individual details, I can trace visual relationships between cards and examine how the same imagery acquires different meanings depending on its context.
+
+ 
+
+The resource also places contemporary interpretations alongside A. E. Waite's original descriptions and divinatory meanings, providing a basis for exploring how tarot interpretation has developed since the early twentieth century.
+
+ 
+
+The project complements my research through the British Tarot Archive, bringing greater attention to the visual language of tarot and the artistic decisions behind its imagery.
+
+ 
+
+[Explore Card Meanings](https://cardmeanings.com/)
+
  
 
 ## Selected research presentations
