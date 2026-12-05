@@ -2,7 +2,7 @@
 
 - Original: https://finbarre.com/press-kit.html
 - Published: 2026-12-05T13:08:58.291Z
-- Updated: 2026-12-05T13:08:58.291Z
+- Updated: 2026-12-05T13:17:39.315Z
 - Description: Press kit for Finbarre Snarey, tarot historian and researcher. Download biographies, media resources and information for interviews and speaking engagements.
 - Author: Finbarre Snarey
 
@@ -14,15 +14,17 @@ Founder and Curator of the British Tarot Archive. Available for interviews, podc
 
  
 
-## **Media resources**
+**Media resources**
 
  
 
 A downloadable press kit and high-resolution portrait are available for interviews, articles, event publicity and speaker introductions.
 
  
+
 - [Download press kit (PDF)](https://finbarre.com/finbarre-press-kit.pdf?utm_source=chatgpt.com)
 - [Download high-resolution portrait (JPEG)](https://finbarre.com/media/website/20230609_123640~2-1.jpg?utm_source=chatgpt.com)
+
  
 
 For additional photographs or media enquiries, please contact **[mail@finbarre.com](mailto:mail@finbarre.com)**.  
