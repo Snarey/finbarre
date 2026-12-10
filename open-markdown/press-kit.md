@@ -2,7 +2,7 @@
 
 - Original: https://finbarre.com/press-kit.html
 - Published: 2026-12-05T13:08:58.291Z
-- Updated: 2026-12-05T14:15:35.268Z
+- Updated: 2026-12-10T22:37:46.696Z
 - Description: Press kit for Finbarre Snarey, tarot historian and researcher. Download biographies, media resources and information for interviews and speaking engagements.
 - Author: Finbarre Snarey
 
@@ -48,7 +48,18 @@ For additional photographs or media enquiries, please contact **[mail@finbarre.c
 - The Guardian
 - Homes & Gardens
 - Real Simple
+- Daily Mirror
 - Tyla
+ 
+
+**Professional and research affiliations**
+
+ 
+- [Association of Critical Heritage Studies (ACHS)](https://www.criticalheritagestudies.org/)
+- [British Art Network (BAN)](https://britishartnetwork.org.uk/)
+- [British Association of Decadence Studies (BADS)](https://bads.gold.ac.uk/)
+- [Centre for Printing History & Culture (CPHC)](https://www.cphc.org.uk/)
+- [Community Archives and Heritage Group (CAHG)](https://www.communityarchives.org.uk/)
  
 
 ## Short biography

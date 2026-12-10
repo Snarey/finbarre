@@ -2,7 +2,7 @@
 
 - Original: https://finbarre.com/about.html
 - Published: 2026-11-30T19:37:54.644Z
-- Updated: 2026-12-05T10:44:14.858Z
+- Updated: 2026-12-10T22:32:52.069Z
 - Description: British tarot historian, founder of the British Tarot Archive and creator of Tarot Interviews and the 50-part Tarot DMs interview series.
 - Author: Finbarre Snarey
 
@@ -74,6 +74,22 @@ In 2026, I coordinated a community-led submission proposing Rider-Waite-Smith ta
  
 
 My aim is to make tarot history accessible to a wider audience and encourage its recognition as a subject of historical, artistic and cultural research.
+
+ 
+
+## Professional and research affiliations
+
+ 
+
+I am a member of several scholarly, cultural and heritage networks that complement my research into British tarot history, visual culture, publishing and living heritage.
+
+ 
+- [Association of Critical Heritage Studies (ACHS)](https://www.criticalheritagestudies.org/)
+- [British Art Network (BAN)](https://britishartnetwork.org.uk/)
+- [British Association of Decadence Studies (BADS)](https://bads.gold.ac.uk/)
+- [Centre for Printing History & Culture (CPHC)](https://www.cphc.org.uk/)
+- [Community Archives and Heritage Group (CAHG)](https://www.communityarchives.org.uk/), through my archival work.
+ 
 
  
 

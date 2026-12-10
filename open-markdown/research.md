@@ -2,7 +2,7 @@
 
 - Original: https://finbarre.com/research.html
 - Published: 2026-11-30T21:01:08.488Z
-- Updated: 2026-12-05T12:27:00.267Z
+- Updated: 2026-12-10T22:34:50.769Z
 - Description: Research by tarot historian Finbarre Snarey into British tarot history, Pamela Colman Smith, the Rider-Waite-Smith tarot and living cultural heritage.
 - Author: Finbarre Snarey
 
@@ -189,6 +189,20 @@ Through the [British Tarot Archive](https://britishtarotarchive.org/), I work wi
 
 Our work preserves the physical history of British tarot and provides a foundation for further research into its artists, publishers and practitioners.
 
+ 
+
+## Research networks and affiliations
+
+ 
+
+My research draws on several disciplines, including art history, print culture, material culture and heritage studies. I maintain memberships and connections with the following research communities:
+
+ 
+- **Association of Critical Heritage Studies (ACHS)**Cultural heritage, living traditions and the preservation of contemporary practices.
+- **British Art Network (BAN)**British art history, visual culture, curatorial practice and the artistic legacy of Pamela Colman Smith.
+- **British Association of Decadence Studies (BADS)**Fin-de-siècle art and literature, Edwardian culture, symbolism and esotericism.
+- **Centre for Printing History & Culture (CPHC)**The production, publication, illustration and distribution of historical tarot decks.
+- **Community Archives and Heritage Group (CAHG)**Community-led archival practice, collection development and the preservation of British tarot heritage.
  
 
 ## Research enquiries and collaborations
